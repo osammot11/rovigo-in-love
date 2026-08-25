@@ -53,8 +53,8 @@ class BankTransferService
             $dueAt = $cutoff;
         }
 
-        $bookingCode = $this->uniqueCode('MAR2027-', 'booking_code');
-        $reference = $this->uniqueCode('PHM27-', 'bank_reference');
+        $bookingCode = $this->uniqueCode('RIL-', 'booking_code');
+        $reference = $this->uniqueCode('RIL-', 'bank_reference');
         $publicToken = Str::random(64);
 
         return [

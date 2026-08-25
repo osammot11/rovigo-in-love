@@ -3,15 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Iscrizione Pescara Half Marathon 2027</title>
+    <title>Iscrizione | Rovigo in Love</title>
     <link rel="stylesheet" href="{{ asset('css/style.css?v=1.8') }}">
 </head>
 <body class="center-items checkout-body">
 
     <div class="checkout-wrapper stack-large">
-        <a href="/" class="checkout-logo"><img src="/images/pescara/logo.png" alt="Pescara Half Marathon 2027"></a>
-        <h1 class="center-text">Iscrizione Pescara Half Marathon 2027</h1>
-        <p class="center-text checkout-intro">16 maggio 2027 · scegli la distanza e registra i partecipanti.</p>
+        <a href="/" class="checkout-logo"><img src="/images/rovigo/logo-blue.svg" alt="Rovigo in Love"></a>
+        <h1 class="center-text">Iscriviti a Rovigo in Love</h1>
+        <p class="center-text checkout-intro">Scegli la tua esperienza e registra i partecipanti. Il cuore della città ti aspetta.</p>
 
         <form action="{{ route('checkout.store') }}" method="POST" id="marathon-form">
             @if($errors->any())
@@ -154,7 +154,7 @@
                     <div class="top-margin-large">
                         <label>
                             <input type="hidden" name="tickets[0][shuttle_needed]" value="0">
-                            <input type="checkbox" name="tickets[0][shuttle_needed]" value="1"> Navetta?
+                            <input type="checkbox" name="tickets[0][shuttle_needed]" value="1"> Servizi accessori?
                         </label>
 
                         <label>

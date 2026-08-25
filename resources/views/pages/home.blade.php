@@ -2,104 +2,49 @@
 
 @push('head')
     <script type="application/ld+json">
-    {"@@context":"https://schema.org","@@type":"SportsEvent","name":"Pescara Half Marathon 2027","startDate":"2027-05-16T09:00:00+02:00","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","eventStatus":"https://schema.org/EventScheduled","url":"https://www.pescarahalfmarathon.it/","image":"https://www.pescarahalfmarathon.it/storage/site/logo/KVykCh4mU9tyOUrZue0gxA9pwzRWiNgum6P25SXr.png","description":"Mezza maratona competitiva, 10 km non competitiva e passeggiata sul lungomare di Pescara.","location":{"@@type":"Place","name":"Pescara","address":{"@@type":"PostalAddress","addressLocality":"Pescara","addressRegion":"Abruzzo","addressCountry":"IT"}},"organizer":{"@@type":"Organization","name":"ASD Run4Fun"}}
+    {"@@context":"https://schema.org","@@type":"SportsEvent","name":"Rovigo in Love","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","eventStatus":"https://schema.org/EventScheduled","url":"https://www.rovigoinlove.it/","image":"{{ url('/images/rovigo/hero-2026.png') }}","description":"L’evento podistico che unisce sport, divertimento e passione nel cuore di Rovigo.","location":{"@@type":"Place","name":"Rovigo","address":{"@@type":"PostalAddress","addressLocality":"Rovigo","addressRegion":"Veneto","addressCountry":"IT"}},"organizer":{"@@type":"Organization","name":"RUN IT A.S.D."}}
     </script>
 @endpush
 
 @section('content')
-    <header class="phm-hero">
-        <video class="phm-hero__video" autoplay muted loop playsinline preload="metadata" aria-hidden="true">
-            <source src="/images/pescara/hero.mp4" type="video/mp4">
-        </video>
-        <div class="phm-hero__veil"></div>
-        <div class="phm-hero__content">
-            <p class="phm-eyebrow">Domenica 16 maggio 2027 · Pescara</p>
-            <img class="phm-hero__logo" src="/images/pescara/logo.png" alt="Pescara Half Marathon 2027">
-            <p class="phm-hero__copy">Un’occasione imperdibile per correre in uno scenario costiero unico, respirando l’aria del mare e sfidando il proprio cronometro su un tracciato veloce.</p>
-            <div class="phm-countdown" id="countdown" aria-label="Conto alla rovescia per Pescara Half Marathon 2027">
-                <div><strong id="days">000</strong><span>giorni</span></div><b>:</b>
-                <div><strong id="hours">00</strong><span>ore</span></div><b>:</b>
-                <div><strong id="minutes">00</strong><span>min</span></div><b>:</b>
-                <div><strong id="seconds">00</strong><span>sec</span></div>
-            </div>
-            <div class="phm-actions">
-                <a href="#percorso" class="phm-btn phm-btn--ghost">Scopri il percorso ↓</a>
-                <a href="#quote" class="phm-btn phm-btn--light">Scegli la tua quota →</a>
-            </div>
+    <header class="ril-hero">
+        <div class="ril-hero__media" role="img" aria-label="Runner alla partenza di Rovigo in Love"></div><div class="ril-hero__wash"></div>
+        <div class="ril-hero__content">
+            <p class="ril-kicker"><span></span> Rovigo · il weekend più romantico dell’anno</p>
+            <h1>Corri con il <br><em>cuore.</em></h1>
+            <p class="ril-hero__lead">Sport, sorrisi e migliaia di persone nel centro di Rovigo. Scegli la tua sfida e vivi la città da una prospettiva completamente nuova.</p>
+            <div class="ril-actions"><a href="#percorsi" class="ril-btn ril-btn--coral">Scopri i percorsi <span>↘</span></a><a href="/iscrizione" class="ril-btn ril-btn--glass">Iscriviti ora <span>→</span></a></div>
         </div>
+        <div class="ril-hero__stamp" aria-hidden="true"><strong>21</strong><span>KM DI<br>EMOZIONI</span></div>
     </header>
 
-    <main class="phm-main">
-        <section id="percorso" class="phm-section phm-course">
-            <div class="phm-section-title"><span class="phm-icon">⚑</span><h2>Il Percorso</h2></div>
-            <div class="phm-course__grid">
-                <div>
-                    <p>L’evento si snoda nel cuore di Pescara, lungo un suggestivo percorso pianeggiante e veloce che costeggia il Mare Adriatico e attraversa i luoghi simbolo della città, come il moderno Ponte del Mare.</p>
-                    <p>La manifestazione prevede il percorso della Mezza Maratona (21,097 km), la 10 km non competitiva e una passeggiata di 5 km.</p>
-                    <div class="phm-stats">
-                        <div><strong>21,097</strong><span>km competitiva</span></div>
-                        <div><strong>10</strong><span>km non competitiva</span></div>
-                        <div><strong>5</strong><span>km passeggiata</span></div>
-                    </div>
-                </div>
-                <div class="phm-course__visual" aria-label="Percorso sul lungomare di Pescara">
-                    <div class="phm-route-line"></div><span class="phm-route-pin phm-route-pin--start">START</span><span class="phm-route-pin phm-route-pin--finish">FINISH</span>
-                    <strong>Pescara<br><small>Mare Adriatico</small></strong>
-                </div>
+    <div class="ril-marquee" aria-label="Le esperienze di Rovigo in Love"><div>HALF MARATHON <b>♥</b> RELAY IN LOVE <b>♥</b> CITY RUN <b>♥</b> WALK FOR YOUR SCHOOL <b>♥</b> ROVIGO IN DOG <b>♥</b></div></div>
+
+    <main class="ril-main">
+        <section id="manifesto" class="ril-intro">
+            <div class="ril-intro__label"><span>01</span> UNA CITTÀ<br>CHE CORRE</div>
+            <div class="ril-intro__copy"><p>Rovigo in Love non è solo una gara.</p><h2>È la città che si mette in movimento, <em>insieme.</em></h2><div class="ril-intro__columns"><p>Dalla mezza maratona omologata FIDAL alle proposte aperte a tutti: un evento in cui performance, divertimento e comunità condividono lo stesso traguardo.</p><p>Runner, famiglie, scuole e amici riempiono il centro di energia. Perché il risultato più bello è vivere Rovigo con chi ami.</p></div></div>
+        </section>
+
+        <section id="percorsi" class="ril-races">
+            <div class="ril-section-head"><div><span>02 · TROVA LA TUA SFIDA</span><h2>Tre modi di<br><em>vivere la corsa.</em></h2></div><p>Dalla prestazione al puro divertimento: c’è una partenza per ogni passo.</p></div>
+            <div class="ril-race-list">
+                <article class="ril-race ril-race--half"><div class="ril-race__number">01</div><div class="ril-race__photo"><img src="/images/rovigo/half-marathon.jpg" alt="Atleti della Brooks Half Marathon" loading="lazy"></div><div class="ril-race__body"><span>COMPETITIVA · FIDAL</span><h3>Brooks<br>Half Marathon</h3><p>21,097 km nel cuore di Rovigo per chi corre contro il tempo, senza dimenticare il paesaggio.</p><a href="/iscrizione?percorso=Brooks%20Half%20Marathon%2021K">SCEGLI LA 21K ↗</a></div><strong class="ril-race__distance">21K</strong></article>
+                <article class="ril-race ril-race--relay"><div class="ril-race__number">02</div><div class="ril-race__photo"><img src="/images/rovigo/relay.png" alt="Due atlete si passano il testimone alla Relay in Love" loading="lazy"></div><div class="ril-race__body"><span>IN DUE · LUDICO MOTORIA</span><h3>Relay<br>in Love</h3><p>La mezza maratona da dividere con una persona speciale. Due frazioni, un unico traguardo.</p><a href="/iscrizione?percorso=Relay%20in%20Love">CORRI IN COPPIA ↗</a></div><strong class="ril-race__distance">2×</strong></article>
+                <article class="ril-race ril-race--city"><div class="ril-race__number">03</div><div class="ril-race__photo"><img src="/images/rovigo/city-run.png" alt="Partenza della City Run" loading="lazy"></div><div class="ril-race__body"><span>APERTA A TUTTI</span><h3>City<br>Run</h3><p>Cinque o dieci chilometri senza cronometro: la festa più colorata per famiglie, scuole e gruppi.</p><a href="/iscrizione?percorso=City%20Run%205%2F10K">ENTRA NELLA FESTA ↗</a></div><strong class="ril-race__distance">5/10</strong></article>
             </div>
         </section>
 
-        <section id="quote" class="phm-section phm-pricing-section">
-            <div class="phm-section-title"><span class="phm-icon">♢</span><h2>Scegli la tua quota</h2></div>
-            <p class="phm-section-lead">Seleziona la categoria più adatta a te e completa l’iscrizione in pochi minuti.</p>
-            <div class="phm-pricing-grid">
-                <article class="phm-price-card phm-price-card--featured">
-                    <div class="phm-card-topline"><span>Competitiva</span><span class="phm-status">Iscrizioni aperte</span></div>
-                    <h3>21KM Competitiva</h3><p>La gara principale. Tessera FIDAL o Runcard e certificato medico agonistico richiesti.</p>
-                    <div class="phm-price"><span>€</span><strong>30</strong><small>,00 / persona</small></div>
-                    <ul><li>✓ Percorso omologato 21,097 km</li><li>✓ Pacco gara e medaglia</li><li>✓ Pettorale con chip</li></ul>
-                    <a href="/iscrizione?percorso=21KM%20Competitiva" class="phm-btn phm-btn--blue">Iscriviti ora</a>
-                </article>
-                <article class="phm-price-card">
-                    <div class="phm-card-topline"><span>Non competitiva</span><span class="phm-status">Promo</span></div>
-                    <h3>10KM non Competitiva</h3><p>Dieci chilometri per vivere il lungomare di Pescara al proprio ritmo.</p>
-                    <div class="phm-price"><span>€</span><strong>10</strong><small>,00 / persona</small></div>
-                    <ul><li>✓ Aperta a runner e appassionati</li><li>✓ Pacco gara incluso</li><li>✓ Assistenza sul percorso</li></ul>
-                    <a href="/iscrizione?percorso=10KM%20non%20Competitiva" class="phm-btn phm-btn--blue">Iscriviti ora</a>
-                </article>
-                <article class="phm-price-card">
-                    <div class="phm-card-topline"><span>Passeggiata</span><span class="phm-status">Per tutti</span></div>
-                    <h3>5KM Passeggiata</h3><p>Una passeggiata sul percorso dell’evento, aperta a famiglie e accompagnatori.</p>
-                    <div class="phm-price"><span>€</span><strong>5</strong><small>,00 / persona</small></div>
-                    <ul><li>✓ Percorso accessibile</li><li>✓ Atmosfera dell’evento</li><li>✓ Nessuna tessera richiesta</li></ul>
-                    <a href="/iscrizione?percorso=5KM%20Passeggiata" class="phm-btn phm-btn--blue">Iscriviti ora</a>
-                </article>
-            </div>
+        <section class="ril-community">
+            <div class="ril-community__image"><img src="/images/rovigo/hero-2026.png" alt="La comunità di Rovigo in Love" loading="lazy"><span>OLTRE 5.000<br>VOLTE GRAZIE</span></div>
+            <div class="ril-community__copy"><span>03 · MOLTO PIÙ DI UNA GARA</span><h2>Ogni passo<br><em>lascia il segno.</em></h2><p>Rovigo in Love fa bene alla città. Il Charity Program, Walk for your School e Rovigo in Dog trasformano la partecipazione in un gesto concreto e condiviso.</p><div class="ril-community__links"><a href="/partnership">CHARITY PROGRAM <b>↗</b></a><a href="/iscrizione">WALK FOR YOUR SCHOOL <b>↗</b></a><a href="/iscrizione">ROVIGO IN DOG <b>↗</b></a></div></div>
         </section>
 
-        <section class="phm-section phm-action-grid">
-            <article class="phm-action-card phm-action-card--navy"><span>Per gruppi e società</span><h3>Iscrivi la tua società sportiva</h3><p>Inserisci più atleti e completa un unico pagamento cumulativo per tutta la squadra.</p><a href="/iscrizione" class="phm-text-link">Crea iscrizione societaria →</a></article>
-            <article class="phm-action-card phm-action-card--blue"><span>Per iscritti</span><h3>Hai già una prenotazione?</h3><p>Contatta lo staff per documenti, ricevute, pettorali e assistenza sulla tua iscrizione.</p><a href="/contattaci" class="phm-text-link">Gestisci la tua iscrizione →</a></article>
+        <section class="ril-steps">
+            <div class="ril-section-head ril-section-head--light"><div><span>04 · PRONTI, PARTENZA</span><h2>La tua gara<br><em>inizia qui.</em></h2></div><a href="/iscrizione" class="ril-btn ril-btn--light">Iscriviti ora <span>→</span></a></div>
+            <div class="ril-steps__grid"><article><b>1</b><h3>Scegli l’esperienza</h3><p>Trova il percorso che parla di te.</p></article><article><b>2</b><h3>Iscriviti online</h3><p>Inserisci i dati e completa il pagamento.</p></article><article><b>3</b><h3>Ricevi la conferma</h3><p>Il tuo titolo di partecipazione arriva via email.</p></article><article><b>4</b><h3>Vivi Rovigo</h3><p>Ci vediamo sotto l’arco di partenza.</p></article></div>
         </section>
 
-        <section class="phm-section phm-how">
-            <div class="phm-section-title"><span class="phm-icon">✓</span><h2>Come funziona</h2></div>
-            <div class="phm-steps">
-                <article><b>1</b><h3>Scegli la quota</h3><p>Seleziona la distanza e compila i dati dell’atleta.</p></article>
-                <article><b>2</b><h3>Completa l’iscrizione</h3><p>Aggiungi i partecipanti e scegli il metodo di pagamento.</p></article>
-                <article><b>3</b><h3>Ricevi la conferma</h3><p>Troverai il riepilogo e il biglietto direttamente via email.</p></article>
-                <article><b>4</b><h3>Preparati a correre</h3><p>Porta con te la conferma il giorno dell’evento.</p></article>
-            </div>
-        </section>
-
-        <section id="sponsor" class="phm-section phm-sponsors">
-            <div class="phm-section-title"><span class="phm-icon">♢</span><h2>I Nostri Sponsor</h2></div>
-            <p class="phm-section-lead">Ringraziamo le aziende e le istituzioni che rendono possibile Pescara Half Marathon 2027.</p>
-            <div class="phm-sponsor-grid">
-                <img src="/images/pescara/sponsor-pienne.jpg" alt="Pienne" loading="lazy"><img src="/images/pescara/sponsor-di-francesco.png" alt="Di Francesco Auto" loading="lazy"><img src="/images/pescara/sponsor-di-vincenzo.png" alt="Di Vincenzo" loading="lazy"><img src="/images/pescara/sponsor-massigen.png" alt="Massigen" loading="lazy"><img src="/images/pescara/sponsor-oropuro.png" alt="Oropuro" loading="lazy"><img src="/images/pescara/sponsor-sisofo.png" alt="Sisofo" loading="lazy">
-            </div>
-        </section>
+        <section id="sponsor" class="ril-partner"><span>PARTNER TECNICO</span><img src="/images/rovigo/brooks.png" alt="Brooks"><p>Una manifestazione resa possibile da partner, istituzioni, associazioni e centinaia di volontari.</p><a href="/partnership">SCOPRI TUTTI I PARTNER →</a></section>
     </main>
 @endsection
-
-@push('scripts')<script src="/homepage-countdown.js?v=3.0"></script>@endpush

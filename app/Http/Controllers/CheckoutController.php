@@ -16,6 +16,7 @@ use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Log;
 use RuntimeException;
 use Throwable;
+use Illuminate\Validation\Rule;
 
 class CheckoutController extends Controller
 {
@@ -33,7 +34,7 @@ class CheckoutController extends Controller
             'tickets.*.first_name' => 'required|string|max:255',
             'tickets.*.last_name' => 'required|string|max:255',
             'tickets.*.codice_fiscale' => 'nullable|string|max:16', 
-            'tickets.*.route_choice' => 'required|in:21KM Competitiva,10KM non Competitiva,5KM Passeggiata',
+            'tickets.*.route_choice' => ['required', Rule::exists('event_categories', 'name')->where('is_active', true)],
             'tickets.*.dob' => 'required|date',
             'tickets.*.birth_place' => 'required|string|max:255',
             'tickets.*.residence_address' => 'required|string|max:255',
@@ -86,7 +87,7 @@ class CheckoutController extends Controller
                 : ['attributes' => [], 'public_token' => null];
 
             $order = Order::create(array_merge([
-                'group_code' => 'PHM_' . strtoupper(\Illuminate\Support\Str::random(10)),
+                'group_code' => 'RIL_' . strtoupper(\Illuminate\Support\Str::random(10)),
                 'total_amount' => $totalAmount,
                 'payment_method' => $validatedData['payment_method'],
                 'is_sports_association' => $request->has('is_sports_association'),
@@ -229,7 +230,7 @@ class CheckoutController extends Controller
             'amount' => (int) round($order->total_amount * 100),
             'currency' => 'eur',
             'payment_method_types' => ['card'],
-            'description' => 'Iscrizione Pescara Half Marathon 2027 - Ordine ' . $order->group_code,
+            'description' => 'Iscrizione Rovigo in Love - Ordine ' . $order->group_code,
             'receipt_email' => $firstTicket?->email,
             'metadata' => [
                 'order_id' => (string) $order->id,
@@ -361,7 +362,7 @@ class CheckoutController extends Controller
         }
 
         $pdf = Pdf::loadView('pdf.ticket', compact('ticket'));
-        $fileName = 'Biglietto_Pescara_Half_Marathon_' . str_replace(' ', '_', $ticket->last_name) . '.pdf';
+        $fileName = 'Biglietto_Rovigo_in_Love_' . str_replace(' ', '_', $ticket->last_name) . '.pdf';
         
         return $pdf->download($fileName);
     }
